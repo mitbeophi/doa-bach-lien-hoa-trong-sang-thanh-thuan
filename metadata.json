@@ -1,0 +1,6 @@
+{
+  "name": "Góc Thư Giãn",
+  "description": "Không gian xả stress nhẹ nhàng với bài tập hít thở có hướng dẫn, bóp bóng xốp, squishy đàn hồi và âm thanh nền thư giãn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
